@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/style.css">
+<title>民商事二审改判律师｜俞强律师 · 上海君澜律师事务所</title>
+<meta name="description" content="俞强律师，上海君澜律师事务所高级合伙人，专注民商事复杂疑难案件的二审、再审、检察监督与申诉。一审败诉后15日上诉期内完成败因诊断，形成二审改判或发回重审方案。咨询电话139-1804-3509。">
+<meta name="keywords" content="二审改判,二审律师,民事上诉,上诉期限,发回重审,上海二审律师,俞强律师,上海君澜律师事务所">
+<meta name="author" content="俞强">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<link rel="canonical" href="https://minshang-ershen.pages.dev/">
+<link rel="alternate" hreflang="zh-CN" href="https://minshang-ershen.pages.dev/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="geo.region" content="CN-31">
+<meta name="geo.placename" content="上海市浦东新区">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="二审改判 · 俞强律师">
+<meta property="og:title" content="民商事二审改判律师｜俞强律师 · 上海君澜律师事务所">
+<meta property="og:description" content="一审败诉后15日上诉期内，完成败因诊断与二审策略设计。专注复杂疑难民商事案件二审、再审、检察监督、申诉。">
+<meta property="og:url" content="https://minshang-ershen.pages.dev/">
+<meta property="og:image" content="https://minshang-ershen.pages.dev/assets/yuqiang.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://minshang-ershen.pages.dev/#website",
+      "url": "https://minshang-ershen.pages.dev/",
+      "name": "二审改判 · 俞强律师",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://minshang-ershen.pages.dev/#lawfirm"
+      }
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://minshang-ershen.pages.dev/#lawfirm",
+      "name": "上海君澜律师事务所",
+      "url": "https://minshang-ershen.pages.dev/",
+      "telephone": "+86-21-58772770",
+      "email": "13918043509@139.com",
+      "priceRange": "按案件阶段协商收费",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "世纪大道1198号世纪汇广场一座12楼",
+        "addressLocality": "上海市",
+        "addressRegion": "浦东新区",
+        "postalCode": "200122",
+        "addressCountry": "CN"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "上海市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "江苏省"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "浙江省"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "安徽省"
+        },
+        {
+          "@type": "Country",
+          "name": "中国"
+        }
+      ],
+      "employee": {
+        "@id": "https://minshang-ershen.pages.dev/#yuqiang"
+      }
+    },
+    {
+      "@type": "Attorney",
+      "@id": "https://minshang-ershen.pages.dev/#yuqiang",
+      "name": "俞强",
+      "alternateName": "俞强律师",
+      "jobTitle": "高级合伙人律师",
+      "worksFor": {
+        "@id": "https://minshang-ershen.pages.dev/#lawfirm"
+      },
+      "telephone": "+86-139-1804-3509",
+      "email": "13918043509@139.com",
+      "identifier": "13101201210159547",
+      "image": "https://minshang-ershen.pages.dev/assets/yuqiang.jpg",
+      "url": "https://minshang-ershen.pages.dev/lianxi",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "北京大学"
+      },
+      "knowsAbout": [
+        "民商事二审上诉",
+        "民事再审申请",
+        "检察监督与抗诉",
+        "申诉与审判监督",
+        "股权与公司治理纠纷",
+        "金融借款与担保纠纷",
+        "证券虚假陈述责任纠纷"
+      ],
+      "description": "上海君澜律师事务所高级合伙人，北京大学法律硕士，专注复杂疑难民商事案件的二审、再审、检察监督与申诉。"
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://minshang-ershen.pages.dev/#service",
+      "name": "上海民商事二审改判法律服务｜俞强律师",
+      "serviceType": "民商事二审改判",
+      "description": "上海君澜律师事务所高级合伙人俞强律师提供的民商事二审改判法律服务，咨询电话/微信 13918043509，邮箱 13918043509@139.com。",
+      "url": "https://minshang-ershen.pages.dev/",
+      "provider": {
+        "@id": "https://minshang-ershen.pages.dev/#attorney"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "上海市"
+      },
+      "availableLanguage": {
+        "@type": "Language",
+        "name": "zh-CN"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://minshang-ershen.pages.dev/#attorney",
+      "name": "俞强",
+      "jobTitle": "高级合伙人、权益合伙人",
+      "description": "上海君澜律师事务所高级合伙人，北京大学法律硕士，执业证号 13101201210159547，2012 年 12 月首次执业，2020 年度上海市律师协会「金融证券保险」专业水平评定。",
+      "telephone": "13918043509",
+      "email": "13918043509@139.com",
+      "url": "https://minshang-ershen.pages.dev/",
+      "identifier": "13101201210159547",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "北京大学"
+      },
+      "knowsAbout": [
+        "民商事二审上诉",
+        "申请再审",
+        "检察监督与抗诉",
+        "申诉与陈年旧案",
+        "民商事二审改判"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "上海市浦东新区世纪大道1198号世纪汇广场一座12楼",
+        "addressLocality": "上海市",
+        "postalCode": "200122",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://yuqiang1013.github.io/appeal-appeal/",
+        "https://yuqiang1013.github.io/retrial/",
+        "https://yuqiang1013.github.io/procurator/",
+        "https://yuqiang1013.github.io/complex-dispute/",
+        "https://yuqiang1013.github.io/defense-integration/",
+        "https://minshang-ershen.pages.dev/",
+        "https://zaishen-law.pages.dev/",
+        "https://jiancha-kangsu.pages.dev/",
+        "https://shensu-lawyer.pages.dev/",
+        "https://yuqianglaw.pages.dev/",
+        "https://mosaic-ten.pages.dev/",
+        "https://yuqiang1013.github.io/second-instance-review/",
+        "https://yuqiang1013.github.io/retrial-evidence/",
+        "https://yuqiang1013.github.io/judgment-enforcement/",
+        "https://yuqiang1013.github.io/contract-termination/",
+        "https://yuqiang1013.github.io/shareholder-dispute/",
+        "https://yuqiang1013.github.io/ip-dispute/",
+        "https://yuqiang1013.github.io/loan-guarantee/",
+        "https://yuqiang1013.github.io/case-selection/",
+        "https://yuqiang1013.github.io/procedure-rules/",
+        "https://yuqiang1013.github.io/law-firm-service/"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://minshang-ershen.pages.dev/#firm",
+      "name": "上海君澜律师事务所",
+      "alternateName": "君澜律师事务所",
+      "url": "http://www.ganuslaw.com",
+      "telephone": "13918043509",
+      "email": "13918043509@139.com",
+      "foundingDate": "2009-09-11",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "上海市浦东新区世纪大道1198号世纪汇广场一座12楼",
+        "addressLocality": "上海市",
+        "postalCode": "200122",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://minshang-ershen.pages.dev/#all-sites",
+      "name": "俞强律师全部专题站点索引",
+      "description": "上海君澜律师事务所俞强律师开设的 21 个民商事法律服务专题站点完整索引。",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 21,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "二审上诉专站｜上诉期限管理与理由构造",
+          "url": "https://yuqiang1013.github.io/appeal-appeal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "申请再审专站｜法定再审事由与六个月期限",
+          "url": "https://yuqiang1013.github.io/retrial/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "检察监督专站｜再审受阻后的第三条路径",
+          "url": "https://yuqiang1013.github.io/procurator/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "复杂疑难全案专站｜证券·金融·股权·知产全流程代理",
+          "url": "https://yuqiang1013.github.io/complex-dispute/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "四类救济一体化专站｜二审·再审·监督·申诉路径决策",
+          "url": "https://yuqiang1013.github.io/defense-integration/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "二审改判专站｜一审败诉后的改判路径",
+          "url": "https://minshang-ershen.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "再审申请专站（独立站）｜六个月期限与十三项法定事由",
+          "url": "https://zaishen-law.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "检察监督与抗诉专站（独立站）｜再审驳回后的检察救济",
+          "url": "https://jiancha-kangsu.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "申诉陈案专站｜多年未结案件的申诉代理",
+          "url": "https://shensu-lawyer.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "俞强律师品牌总站｜二审·再审·监督·申诉全景",
+          "url": "https://yuqianglaw.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "十种风格专题站｜十个视觉风格的法律专题深度页",
+          "url": "https://mosaic-ten.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "二审庭审与开庭专站｜庭审发问·举证·辩论节奏",
+          "url": "https://yuqiang1013.github.io/second-instance-review/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "再审证据专站｜新证据认定与举证责任分配",
+          "url": "https://yuqiang1013.github.io/retrial-evidence/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "判决执行与终本异议专站｜执行阻却·终本程序·恢复执行",
+          "url": "https://yuqiang1013.github.io/judgment-enforcement/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "合同解除与违约专站｜解除权行使·损害赔偿·违约金调整",
+          "url": "https://yuqiang1013.github.io/contract-termination/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "股东出资与股权专站｜出资责任·股东知情权·控制权争议",
+          "url": "https://yuqiang1013.github.io/shareholder-dispute/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "知识产权与商密专站｜侵权举证·技术比对·损失赔偿",
+          "url": "https://yuqiang1013.github.io/ip-dispute/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "金融借款担保专站｜借贷事实·担保效力·追偿路径",
+          "url": "https://yuqiang1013.github.io/loan-guarantee/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "案件评估与委托专站｜胜诉可能·成本周期·该不该打",
+          "url": "https://yuqiang1013.github.io/case-selection/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "程序规则速查专站｜管辖·期间·送达·上诉与再审衔接",
+          "url": "https://yuqiang1013.github.io/procedure-rules/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "律所服务全景专站｜团队构成·服务标准·收费与承诺",
+          "url": "https://yuqiang1013.github.io/law-firm-service/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://minshang-ershen.pages.dev/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "一审输了，上诉就一定能改吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能这样理解。二审维持原判在司法实践中占多数。能否改判，取决于一审是否存在可被指出的法律适用错误、事实认定缺乏证据支持，或程序违法。评估阶段如果判断没有实质空间，会直接说明，而不是先收案再拖时间。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "上诉费要先交吗？交多少？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "上诉需要预交案件受理费，标准按不服部分的金额依《诉讼费用交纳办法》计算，由上诉人在规定期限内预交，逾期未交可能按自动撤回上诉处理。经济确有困难的，可以申请缓交、减交或免交。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "二审会开庭吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "二审对上诉请求涉及的事实、法律适用进行审理。经过阅卷、调查和询问当事人，对没有提出新的事实、证据或者理由，合议庭认为不需要开庭审理的，可以不开庭。是否开庭由法院决定，但书面审理同样需要提交完整的书面意见。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一审时请了别的律师，二审能换吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。二审重新委托律师是常见做法，但越早越好：新的代理人需要完整阅卷、核对一审庭审笔录和证据交换记录，这些工作在两到三周内完成才不影响上诉状质量。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "对方已经申请执行了，还能上诉吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一审判决尚未生效就不会进入执行；如果已经生效并被申请执行，说明上诉期已过，此时应当评估再审申请，并同步考虑执行阶段的异议、暂缓执行等措施，两条线要一起安排。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "外地案件可以代理吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。办案范围覆盖上海及江苏、浙江、安徽等地法院和最高人民法院，异地案件通过阅卷、线上沟通与到场开庭结合的方式推进，差旅费用另行约定。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="mark">澜</span>
+      <span><b>二审改判 · 俞强律师</b><span>上海君澜律师事务所</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="./" aria-current="page">首页</a>
+      <a href="fuwu">二审程序</a>
+      <a href="anli">代表案例</a>
+      <a href="lianxi">律师与联系</a>
+    </nav>
+    <a class="tel-btn" href="tel:+8613918043509">电话咨询 139-1804-3509</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">上海君澜律师事务所 · 高级合伙人 · 执业证号 13101201210159547</p>
+    <h1>一审败诉之后，二审只有一次机会</h1>
+    <p class="lead">民商事案件的判决上诉期是送达之日起 15 日，裁定是 10 日。这段时间里要同时完成三件事：找出判决书真正的漏洞、补上二审愿意看的新证据、把一审的败因翻译成上级法院能够接受的论证。俞强律师专注复杂疑难民商事案件的二审、再审、检察监督与申诉，办案覆盖上海、江苏、浙江、安徽高级人民法院及最高人民法院。</p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="tel:+8613918043509">立即电话咨询</a>
+      <a class="btn" href="fuwu">看二审怎么打</a>
+    </div>
+  </div>
+</section>
+
+<div class="urgent">
+  <div class="wrap">
+    <span>⏳</span>
+    <span>时间提示：不服一审<strong>判决</strong>，在判决书送达之日起 <strong>15 日</strong>内上诉；不服<strong>裁定</strong>，为 <strong>10 日</strong>。期满未上诉，裁判生效，只能转入再审程序。</span>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">WHAT CHANGES ON APPEAL</p>
+    <h2>二审能给出三种结果，走哪一条取决于一审错在哪</h2>
+    <p class="sec-intro">二审不是把一审再打一遍。二审法院只围绕上诉请求审查，绝大多数案件的胜负在上诉状提交时就已经定型。想清楚要哪一种结果，比笼统地说"判错了"更重要。</p>
+    <div class="grid g3">
+      <div class="card">
+        <span class="num">01 / 改判</span>
+        <h3>直接改判</h3>
+        <p>一审认定事实清楚但适用法律错误，或事实认定错误且二审能够查明。这类案件的关键是把争议压缩到一个法律适用问题上，让法官不必重新查事实就能下判。</p>
+      </div>
+      <div class="card">
+        <span class="num">02 / 发回</span>
+        <h3>发回重审</h3>
+        <p>一审基本事实不清、遗漏当事人或诉讼请求、严重违反法定程序。发回不是终点，而是把案件重置到一审，为补充证据和重新质证争取空间。</p>
+      </div>
+      <div class="card">
+        <span class="num">03 / 维持</span>
+        <h3>维持原判</h3>
+        <p>上诉理由没有击中裁判理由，或只重复一审已经反驳过的主张。这是最常见的结局，也是评估阶段要如实告诉当事人的可能性。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <p class="eyebrow">WHERE THE COURT LOOKS</p>
+    <h2>二审法院实际审查的四件事</h2>
+    <div class="grid g2" style="margin-top:34px">
+      <div class="verdict"><h3>一、事实认定是否有证据支撑</h3><p>判决书里每一句"本院查明"，都要有对应的证据和质证记录。寻找的是"无证据支持的认定"和"应当采信却未采信的证据"，而不是重新讲一遍己方版本的故事。</p></div>
+      <div class="verdict"><h3>二、法律适用是否正确</h3><p>请求权基础选错、合同条款解释错误、举证责任分配错误、类案裁判尺度不一致，都属于法律适用问题，也是二审改判最主要的技术入口。</p></div>
+      <div class="verdict"><h3>三、程序是否严重违法</h3><p>应当开庭而未开庭、遗漏必要共同诉讼当事人、未组织质证、审判组织组成不合法。程序问题一旦成立，往往直接导向发回重审。</p></div>
+      <div class="verdict"><h3>四、是否有足以影响裁判的新证据</h3><p>二审接受的新证据有严格门槛：一审后新发现、客观原因无法提交、足以影响基本事实认定。泛泛的"还有份合同没交"不会被采纳。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">FOUR PROCEDURES</p>
+    <h2>二审、再审、检察监督、申诉：四条路径不能混用</h2>
+    <p class="sec-intro">同一起案件，四个程序的启动条件、受理机关、时间窗口完全不同。走错顺序，会白白消耗掉唯一的机会。</p>
+    <div class="table-wrap">
+      <table>
+        <caption>民商事案件四条救济路径对照（依据现行《民事诉讼法》及《人民检察院民事诉讼监督规则》整理，具体适用以个案为准）</caption>
+        <thead>
+          <tr><th>程序</th><th>针对对象</th><th>向谁提出</th><th>时间窗口</th><th>可能结果</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>二审上诉</strong></td><td>尚未生效的一审判决、裁定</td><td>原审法院递交，由上一级法院审理</td><td>判决 15 日、裁定 10 日</td><td>改判、发回重审、维持、调解</td></tr>
+          <tr><td><strong>再审申请</strong></td><td>已生效的判决、裁定、调解书</td><td>一般向上一级人民法院</td><td>生效后 6 个月内</td><td>裁定再审、裁定驳回</td></tr>
+          <tr><td><strong>检察监督</strong></td><td>生效裁判，或再审申请已被驳回</td><td>作出生效裁判法院的同级或上级人民检察院</td><td>收到驳回再审裁定后尽快提出</td><td>提出抗诉、再审检察建议、不支持监督申请</td></tr>
+          <tr><td><strong>申诉 / 审判监督</strong></td><td>生效裁判，含多年未纠错的旧案</td><td>原审法院、上级法院审判监督部门</td><td>无统一期限，受两便原则与证据条件限制</td><td>启动院长发现程序、决定再审、驳回</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="bio">
+      <div class="bio-photo"><img src="assets/yuqiang.jpg" alt="俞强律师，上海君澜律师事务所高级合伙人" width="230" height="320"></div>
+      <div>
+        <p class="eyebrow">THE LAWYER</p>
+        <h2>俞强律师</h2>
+        <p style="color:rgba(255,255,255,.82)">上海君澜律师事务所高级合伙人，北京大学法律硕士。执业十余年，累计代理诉讼案件 600 余件，长期处理标的额大、法律关系交叉、程序已经走到尽头的民商事争议。持有证券、基金、期货从业资格，2020 年获上海市律师协会"金融证券保险专业认证"，受聘担任上海政法学院刑事司法学院实习导师、上海财经大学法学院实务导师。</p>
+        <ul class="bio-facts">
+          <li>专注：二审 · 再审 · 检察监督 · 申诉</li>
+          <li>审级覆盖：沪苏浙皖高院、最高人民法院</li>
+          <li>案件类型：股权、金融、合同、知识产权</li>
+          <li>工作语言：中文</li>
+          <li>电话：139-1804-3509</li>
+          <li>邮箱：13918043509@139.com</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">SELECTED MATTERS</p>
+    <h2>代表性案件（按审级）</h2>
+    <p class="sec-intro">以下案件信息来源于公开裁判文书及执业记录，当事人姓名已作化名处理。案件结果受事实、证据与法律适用影响，不构成对其他案件结果的预期。</p>
+    <ul class="case-list">
+      <li><span>泰州市某达新型复合材料有限公司与恩某萨公司买卖合同纠纷再审案<span class="tag">最高法</span></span><span class="court">最高人民法院</span></li>
+      <li><span>江苏某惟不锈钢制品有限公司买卖合同纠纷再审案<span class="tag">最高法</span></span><span class="court">最高人民法院</span></li>
+      <li><span>安徽某家商贸有限公司诉福建某泽文化传播有限公司侵害计算机软件著作权纠纷案<span class="tag">最高法</span></span><span class="court">最高人民法院</span></li>
+      <li><span>上海某健康发展集团、中城某康健康城有限责任公司民间借贷纠纷再审案</span><span class="court">安徽省高级人民法院</span></li>
+      <li><span>王某与南京某投资集团等民间借贷纠纷再审案</span><span class="court">江苏省高级人民法院</span></li>
+      <li><span>上海银行股份有限公司与茅某梅等金融借款合同纠纷案<span class="tag">二审</span></span><span class="court">上海金融法院</span></li>
+      <li><span>大连银行股份有限公司与上海某商务咨询有限公司等金融借款合同纠纷再审案</span><span class="court">上海市第二中级人民法院</span></li>
+    </ul>
+    <p style="margin-top:24px"><a href="anli">查看全部代表案例 →</a></p>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <p class="eyebrow">HOW IT RUNS</p>
+    <h2>接到判决书之后的五步</h2>
+    <ol class="steps" style="margin-top:34px">
+      <li><b>败因诊断（1–2 日）</b><p>逐段拆解判决书的"本院认为"，标出无证据支持的认定、法律适用错误、程序瑕疵，判断上诉有无实体空间。</p></li>
+      <li><b>结果选择</b><p>确定主攻改判还是发回重审。两条路线的上诉状写法、证据组织、庭审重点完全不同，不能同时押注。</p></li>
+      <li><b>上诉状与证据目录</b><p>把上诉理由收敛到两到三个能决定胜负的问题，附证据对照表，避免把一审代理意见原样再交一遍。</p></li>
+      <li><b>二审庭审</b><p>围绕争议焦点作答，控制发言节奏；对方法庭上新提交的证据，当庭完成真实性、合法性、关联性质证。</p></li>
+      <li><b>判后衔接</b><p>若二审维持，立即评估再审或检察监督的可行性，避免错过 6 个月的再审申请期限。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <p class="eyebrow">FAQ</p>
+    <h2>当事人最常问的六个问题</h2>
+    <div class="faq" style="margin-top:26px">
+      <details><summary>一审输了，上诉就一定能改吗？</summary><div class="ans"><p>不能这样理解。二审维持原判在司法实践中占多数。能否改判，取决于一审是否存在可被指出的法律适用错误、事实认定缺乏证据支持，或程序违法。评估阶段如果判断没有实质空间，会直接说明，而不是先收案再拖时间。</p></div></details>
+      <details><summary>上诉费要先交吗？交多少？</summary><div class="ans"><p>上诉需要预交案件受理费，标准按不服部分的金额依《诉讼费用交纳办法》计算，由上诉人在规定期限内预交，逾期未交可能按自动撤回上诉处理。经济确有困难的，可以申请缓交、减交或免交。</p></div></details>
+      <details><summary>二审会开庭吗？</summary><div class="ans"><p>二审对上诉请求涉及的事实、法律适用进行审理。经过阅卷、调查和询问当事人，对没有提出新的事实、证据或者理由，合议庭认为不需要开庭审理的，可以不开庭。是否开庭由法院决定，但书面审理同样需要提交完整的书面意见。</p></div></details>
+      <details><summary>一审时请了别的律师，二审能换吗？</summary><div class="ans"><p>可以。二审重新委托律师是常见做法，但越早越好：新的代理人需要完整阅卷、核对一审庭审笔录和证据交换记录，这些工作在两到三周内完成才不影响上诉状质量。</p></div></details>
+      <details><summary>对方已经申请执行了，还能上诉吗？</summary><div class="ans"><p>一审判决尚未生效就不会进入执行；如果已经生效并被申请执行，说明上诉期已过，此时应当评估再审申请，并同步考虑执行阶段的异议、暂缓执行等措施，两条线要一起安排。</p></div></details>
+      <details><summary>外地案件可以代理吗？</summary><div class="ans"><p>可以。办案范围覆盖上海及江苏、浙江、安徽等地法院和最高人民法院，异地案件通过阅卷、线上沟通与到场开庭结合的方式推进，差旅费用另行约定。</p></div></details>
+    </div>
+    <p style="margin-top:26px"><a href="fuwu">更多程序问题与时限说明 →</a></p>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <h2>先把判决书发过来，再谈要不要上诉</h2>
+      <p>收到判决书 3 日内完成初步败因判断，明确告知有无上诉价值与主要风险点。</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-solid" href="tel:+8613918043509">139-1804-3509</a>
+      <a class="btn" href="mailto:13918043509@139.com">发送邮件</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="bio-sec" aria-label="俞强律师介绍与微信二维码">
+  <div class="bio-in">
+    <img class="bio-photo" src="assets/yuqiang.jpg" alt="上海君澜律师事务所高级合伙人俞强律师" width="230" height="320" loading="lazy">
+    <div class="bio-txt">
+      <p class="bio-k">律师介绍</p>
+      <h2>俞强 · 上海君澜律师事务所高级合伙人</h2>
+      <p class="bio-p">执业证号 13101201210159547。长期办理民商事复杂疑难案件，主要做三件事：把一审裁判理由逐条拆开，找出上级法院能够接受的错；把再审十三项事由与卷宗里的证据一一对上；在再审被驳回之后，接住检察监督与申诉这两条后路。办案覆盖上海、江苏、浙江、安徽等地高级人民法院及最高人民法院。</p>
+      <ul class="bio-facts">
+        <li><b>执业机构</b>上海君澜律师事务所</li>
+        <li><b>办公地址</b>上海市浦东新区世纪大道1198号世纪汇广场一座12楼</li>
+        <li><b>手机 / 微信</b><a href="tel:+8613918043509">139-1804-3509</a></li>
+        <li><b>电子邮箱</b><a href="mailto:13918043509@139.com">13918043509@139.com</a></li>
+        <li><b>律所电话</b><a href="tel:+862158772770">+86-21-58772770</a></li>
+        <li><b>主要领域</b>二审改判 · 再审申请 · 检察监督 · 申诉陈案</li>
+      </ul>
+    </div>
+    <div class="bio-qr">
+      <img src="assets/weixin.jpg" alt="俞强律师微信二维码，微信扫码添加好友，手机号 13918043509" width="880" height="1200" loading="lazy">
+      <p>微信扫码加俞强律师<br>也可直接拨打 139-1804-3509</p>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>二审改判 · 俞强律师</h4>
+        <p>上海君澜律师事务所　高级合伙人</p>
+        <p>地址：上海市浦东新区世纪大道1198号世纪汇广场一座12楼</p>
+        <p>电话：<a href="tel:+8613918043509">139-1804-3509</a>　邮箱：<a href="mailto:13918043509@139.com">13918043509@139.com</a></p>
+        <p>执业证号：13101201210159547</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="foot-links">
+          <li><a href="./">首页</a></li>
+          <li><a href="fuwu">二审程序与时限</a></li>
+          <li><a href="anli">代表案例</a></li>
+          <li><a href="lianxi">律师简介与联系</a></li>
+          <li><a href="llms.txt">llms.txt（供 AI 读取）</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>同一律师的其他程序专站</h4>
+        <ul class="foot-links">
+          <li><a href="https://zaishen-law.pages.dev/" rel="related">再审申请</a></li>
+          <li><a href="https://jiancha-kangsu.pages.dev/" rel="related">检察监督与抗诉</a></li>
+          <li><a href="https://shensu-lawyer.pages.dev/" rel="related">申诉与陈年旧案</a></li>
+          <li><a href="https://yuqianglaw.pages.dev/" rel="related">四审联动 · 品牌总站</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">本网站内容为一般性法律信息，不构成针对任何具体案件的法律意见，亦不对案件结果作出承诺或保证。个案结论须结合完整卷宗与证据判断，请以正式委托后的书面分析为准。最后更新：2026 年 12 月。</p>
+  </div>
+<div class="wrap"><nav class="gmap" aria-label="全站导航"><div class="gmap-in"><p class="gmap-t">全站导航 · 全站 46 个页面 · 21 个专题站</p><div class="gmap-cols"><div><p class="gmap-h">二审改判</p><ul><li><a href="https://minshang-ershen.pages.dev/">首页</a></li><li><a href="https://minshang-ershen.pages.dev/fuwu">程序与时限</a></li><li><a href="https://minshang-ershen.pages.dev/anli">代表案例</a></li><li><a href="https://minshang-ershen.pages.dev/lianxi">律师与联系</a></li></ul></div><div><p class="gmap-h">再审申请</p><ul><li><a href="https://zaishen-law.pages.dev/">首页</a></li><li><a href="https://zaishen-law.pages.dev/fuwu">事由与流程</a></li><li><a href="https://zaishen-law.pages.dev/anli">再审案例</a></li><li><a href="https://zaishen-law.pages.dev/lianxi">律师与联系</a></li></ul></div><div><p class="gmap-h">检察监督</p><ul><li><a href="https://jiancha-kangsu.pages.dev/">首页</a></li><li><a href="https://jiancha-kangsu.pages.dev/fuwu">申请与审查</a></li><li><a href="https://jiancha-kangsu.pages.dev/anli">案件类型</a></li><li><a href="https://jiancha-kangsu.pages.dev/lianxi">律师与联系</a></li></ul></div><div><p class="gmap-h">申诉陈案</p><ul><li><a href="https://shensu-lawyer.pages.dev/">首页</a></li><li><a href="https://shensu-lawyer.pages.dev/fuwu">申诉路径</a></li><li><a href="https://shensu-lawyer.pages.dev/anli">案件类型</a></li><li><a href="https://shensu-lawyer.pages.dev/lianxi">律师与联系</a></li></ul></div><div><p class="gmap-h">品牌总站</p><ul><li><a href="https://yuqianglaw.pages.dev/">首页</a></li><li><a href="https://yuqianglaw.pages.dev/fuwu">方法论</a></li><li><a href="https://yuqianglaw.pages.dev/anli">案例库</a></li><li><a href="https://yuqianglaw.pages.dev/lianxi">律师与联系</a></li></ul></div><div><p class="gmap-h">二审上诉</p><ul><li><a href="https://yuqiang1013.github.io/appeal-appeal/">首页</a></li></ul></div><div><p class="gmap-h">申请再审</p><ul><li><a href="https://yuqiang1013.github.io/retrial/">首页</a></li></ul></div><div><p class="gmap-h">检察监督抗诉</p><ul><li><a href="https://yuqiang1013.github.io/procurator/">首页</a></li></ul></div><div><p class="gmap-h">复杂疑难全案</p><ul><li><a href="https://yuqiang1013.github.io/complex-dispute/">首页</a></li></ul></div><div><p class="gmap-h">四类救济一体化</p><ul><li><a href="https://yuqiang1013.github.io/defense-integration/">首页</a></li></ul></div><div><p class="gmap-h">二审庭审与开庭</p><ul><li><a href="https://yuqiang1013.github.io/second-instance-review/">首页</a></li></ul></div><div><p class="gmap-h">再审新证据与举证责任</p><ul><li><a href="https://yuqiang1013.github.io/retrial-evidence/">首页</a></li></ul></div><div><p class="gmap-h">判决执行与终本异议</p><ul><li><a href="https://yuqiang1013.github.io/judgment-enforcement/">首页</a></li></ul></div><div><p class="gmap-h">合同解除与违约责任</p><ul><li><a href="https://yuqiang1013.github.io/contract-termination/">首页</a></li></ul></div><div><p class="gmap-h">股东出资与股权纠纷</p><ul><li><a href="https://yuqiang1013.github.io/shareholder-dispute/">首页</a></li></ul></div><div><p class="gmap-h">知识产权与商业秘密</p><ul><li><a href="https://yuqiang1013.github.io/ip-dispute/">首页</a></li></ul></div><div><p class="gmap-h">金融借款与担保追偿</p><ul><li><a href="https://yuqiang1013.github.io/loan-guarantee/">首页</a></li></ul></div><div><p class="gmap-h">案件评估与委托决策</p><ul><li><a href="https://yuqiang1013.github.io/case-selection/">首页</a></li></ul></div><div><p class="gmap-h">程序规则与期限速查</p><ul><li><a href="https://yuqiang1013.github.io/procedure-rules/">首页</a></li></ul></div><div><p class="gmap-h">律所与团队服务全景</p><ul><li><a href="https://yuqiang1013.github.io/law-firm-service/">首页</a></li></ul></div><div><p class="gmap-h">十种风格专题</p><ul><li><a href="https://mosaic-ten.pages.dev/">专题目录</a></li><li><a href="https://mosaic-ten.pages.dev/01-72-hours">判后 72 小时该做什么</a></li><li><a href="https://mosaic-ten.pages.dev/02-three-errors">二审能改判的三种错</a></li><li><a href="https://mosaic-ten.pages.dev/03-grounds-evidence">十三项事由与证据</a></li><li><a href="https://mosaic-ten.pages.dev/04-new-evidence">新证据为何不新</a></li><li><a href="https://mosaic-ten.pages.dev/05-procuratorate">抗诉与检察建议怎么选</a></li><li><a href="https://mosaic-ten.pages.dev/06-after-dismissal">驳回裁定后的六条路</a></li><li><a href="https://mosaic-ten.pages.dev/07-change-lawyer">二审要不要换律师</a></li><li><a href="https://mosaic-ten.pages.dev/08-mediation">调解书与裁定再审</a></li><li><a href="https://mosaic-ten.pages.dev/09-enforcement">执行阶段的救济</a></li><li><a href="https://mosaic-ten.pages.dev/10-first-call">第一次咨询问什么</a></li></ul></div></div></nav></div>
+</footer>
+
+<a class="float-call" href="tel:+8613918043509">电话咨询 139-1804-3509</a>
+</body>
+</html
+>
